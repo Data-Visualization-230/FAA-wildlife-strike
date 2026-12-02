@@ -1,0 +1,110 @@
+{
+  "created": "2026-12-02T05:26:25",
+  "source_file": "clean_wildlife.parquet",
+  "rows_in_file": 361897,
+  "assessed_rows_used": 233989,
+  "unassessed_rows_dropped": 127908,
+  "split": {
+    "fit_years": "<2019",
+    "validation_years": "2019-2021",
+    "train_years": "<2022",
+    "test_years": ">=2022",
+    "n_fit": 146426,
+    "n_val": 24445,
+    "n_train": 170871,
+    "n_test": 63118,
+    "damage_rate_fit": 0.11437176457732916,
+    "damage_rate_val": 0.07883002659030476,
+    "damage_rate_train": 0.10928712303433584,
+    "damage_rate_test": 0.05879463861339079
+  },
+  "features_used": [
+    "TIME_OF_DAY",
+    "AIRPORT",
+    "RUNWAY",
+    "STATE",
+    "FAAREGION",
+    "OPERATOR",
+    "AIRCRAFT",
+    "AMA",
+    "AMO",
+    "EMA",
+    "EMO",
+    "AC_CLASS",
+    "AC_MASS",
+    "TYPE_ENG",
+    "NUM_ENGS",
+    "ENG_1_POS",
+    "ENG_2_POS",
+    "ENG_3_POS",
+    "ENG_4_POS",
+    "PHASE_OF_FLIGHT",
+    "HEIGHT",
+    "SPEED",
+    "SKY",
+    "SPECIES",
+    "WARNED",
+    "DISTANCE",
+    "CALCULATED_MONTH",
+    "SEASON",
+    "HOUR",
+    "NUM_SEEN_CAT",
+    "NUM_STRUCK_CAT",
+    "SIZE_CAT",
+    "HEIGHT_MISSING",
+    "SPEED_MISSING",
+    "DISTANCE_MISSING"
+  ],
+  "features_excluded_on_purpose": [
+    "CALCULATED_YEAR",
+    "INGESTED_OTHER"
+  ],
+  "caps_train_p99": {
+    "HEIGHT": 9200.0,
+    "SPEED": 250.0,
+    "DISTANCE": 25.0
+  },
+  "champion": "Gradient boosting",
+  "chosen": {
+    "Logistic regression": {
+      "strategy": "none",
+      "params": {
+        "C": 0.01
+      },
+      "val_PR_AUC": 0.480391624417448,
+      "threshold_f1": 0.246927684461213,
+      "threshold_recall80": 0.07089070934648443
+    },
+    "Random forest": {
+      "strategy": "none",
+      "params": {
+        "max_depth": null,
+        "min_samples_leaf": 20,
+        "max_features": 0.3
+      },
+      "val_PR_AUC": 0.5150297727821269,
+      "threshold_f1": 0.2992728181860758,
+      "threshold_recall80": 0.082707083602222
+    },
+    "Gradient boosting": {
+      "strategy": "none",
+      "params": {
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 200,
+        "l2_regularization": 10.0
+      },
+      "val_PR_AUC": 0.5229247143752804,
+      "threshold_f1": 0.2731461137922053,
+      "threshold_recall80": 0.07052405767252347
+    }
+  },
+  "fast_mode": false,
+  "seed": 42,
+  "versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6"
+  }
+}

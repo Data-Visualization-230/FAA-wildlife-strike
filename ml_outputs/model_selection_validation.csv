@@ -1,0 +1,28 @@
+model,stage,strategy,params,val PR-AUC,val ROC-AUC,val recall in top 10%,seconds
+Logistic regression,hyper-parameter search,class_weight,"{""C"": 0.01}",0.47711697148681653,0.855763443215329,0.5443694862480539,7.9
+Logistic regression,hyper-parameter search,class_weight,"{""C"": 1.0}",0.4769808344956946,0.8551715855015923,0.5454073689673067,8.5
+Logistic regression,hyper-parameter search,class_weight,"{""C"": 0.1}",0.47705748022992156,0.8552307436182173,0.5454073689673067,7.2
+Logistic regression,imbalance strategy,class_weight,"{""C"": 0.01}",0.47711697148681653,0.855763443215329,0.5443694862480539,0.0
+Logistic regression,imbalance strategy,none,"{""C"": 0.01}",0.480391624417448,0.8534846458300118,0.5422937208095485,5.0
+Logistic regression,imbalance strategy,smote,"{""C"": 0.01}",0.47611949675346377,0.8523837794205621,0.5422937208095485,17.4
+Logistic regression,-> CHOSEN,none,"{""C"": 0.01}",0.480391624417448,0.8534846458300118,0.5422937208095485,
+Random forest,hyper-parameter search,class_weight,"{""max_depth"": 12, ""min_samples_leaf"": 20, ""max_features"": 0.3}",0.5106464220396393,0.869731476538195,0.5651271406331084,111.1
+Random forest,hyper-parameter search,class_weight,"{""max_depth"": null, ""min_samples_leaf"": 50, ""max_features"": ""sqrt""}",0.4955337110988306,0.8663411541423611,0.5677218474312403,47.0
+Random forest,hyper-parameter search,class_weight,"{""max_depth"": null, ""min_samples_leaf"": 20, ""max_features"": 0.3}",0.5109694875523129,0.8687781251675128,0.568759730150493,125.3
+Random forest,hyper-parameter search,class_weight,"{""max_depth"": 20, ""min_samples_leaf"": 50, ""max_features"": 0.3}",0.5064663502940759,0.8686877517532765,0.5640892579138558,114.8
+Random forest,hyper-parameter search,class_weight,"{""max_depth"": 20, ""min_samples_leaf"": 20, ""max_features"": ""sqrt""}",0.505097666285326,0.8682552545290066,0.568759730150493,56.8
+Random forest,imbalance strategy,class_weight,"{""max_depth"": null, ""min_samples_leaf"": 20, ""max_features"": 0.3}",0.5109694875523129,0.8687781251675128,0.568759730150493,0.0
+Random forest,imbalance strategy,none,"{""max_depth"": null, ""min_samples_leaf"": 20, ""max_features"": 0.3}",0.5150297727821269,0.8685849913161785,0.5755059678256357,140.1
+Random forest,-> CHOSEN,none,"{""max_depth"": null, ""min_samples_leaf"": 20, ""max_features"": 0.3}",0.5150297727821269,0.8685849913161785,0.5755059678256357,
+Gradient boosting,hyper-parameter search,class_weight,"{""learning_rate"": 0.1, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 100, ""l2_regularization"": 1.0}",0.5169617477389993,0.8713140656246264,0.5703165542293721,17.4
+Gradient boosting,hyper-parameter search,class_weight,"{""learning_rate"": 0.03, ""max_leaf_nodes"": 63, ""min_samples_leaf"": 200, ""l2_regularization"": 1.0}",0.5156317642069194,0.8725761937875174,0.5697976128697457,49.9
+Gradient boosting,hyper-parameter search,class_weight,"{""learning_rate"": 0.06, ""max_leaf_nodes"": 63, ""min_samples_leaf"": 100, ""l2_regularization"": 1.0}",0.5134117530983732,0.8722311316604331,0.5708354955889985,32.0
+Gradient boosting,hyper-parameter search,class_weight,"{""learning_rate"": 0.06, ""max_leaf_nodes"": 15, ""min_samples_leaf"": 20, ""l2_regularization"": 1.0}",0.5160850222180536,0.8702966589422344,0.5697976128697457,30.8
+Gradient boosting,hyper-parameter search,class_weight,"{""learning_rate"": 0.1, ""max_leaf_nodes"": 15, ""min_samples_leaf"": 200, ""l2_regularization"": 10.0}",0.5206352347146221,0.8715058513069611,0.5692786715101193,25.4
+Gradient boosting,hyper-parameter search,class_weight,"{""learning_rate"": 0.03, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 20, ""l2_regularization"": 10.0}",0.5174391939151707,0.8720403945539872,0.5682407887908666,57.0
+Gradient boosting,hyper-parameter search,class_weight,"{""learning_rate"": 0.1, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 20, ""l2_regularization"": 10.0}",0.517835556362973,0.8709310704005555,0.5672029060716139,20.8
+Gradient boosting,hyper-parameter search,class_weight,"{""learning_rate"": 0.06, ""max_leaf_nodes"": 63, ""min_samples_leaf"": 100, ""l2_regularization"": 10.0}",0.5165415056381737,0.8723634711558436,0.5661650233523612,32.7
+Gradient boosting,imbalance strategy,class_weight,"{""learning_rate"": 0.1, ""max_leaf_nodes"": 15, ""min_samples_leaf"": 200, ""l2_regularization"": 10.0}",0.5206352347146221,0.8715058513069611,0.5692786715101193,0.0
+Gradient boosting,imbalance strategy,none,"{""learning_rate"": 0.1, ""max_leaf_nodes"": 15, ""min_samples_leaf"": 200, ""l2_regularization"": 10.0}",0.5229247143752804,0.8719837138419346,0.574468085106383,29.4
+Gradient boosting,imbalance strategy,smote,"{""learning_rate"": 0.1, ""max_leaf_nodes"": 15, ""min_samples_leaf"": 200, ""l2_regularization"": 10.0}",0.4381300274261679,0.8420325839311255,0.48936170212765956,67.8
+Gradient boosting,-> CHOSEN,none,"{""learning_rate"": 0.1, ""max_leaf_nodes"": 15, ""min_samples_leaf"": 200, ""l2_regularization"": 10.0}",0.5229247143752804,0.8719837138419346,0.574468085106383,
