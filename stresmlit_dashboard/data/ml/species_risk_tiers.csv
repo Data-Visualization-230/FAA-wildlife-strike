@@ -1,0 +1,765 @@
+SPECIES,n,damaging,smoothed rate,risk tier
+Unknown bird - small,42369,1236,0.029210072010679343,Unknown species
+Unknown bird - medium,34643,4416,0.12746114711538778,Unknown species
+Unknown bird,14952,983,0.06580187967276828,Unknown species
+Gulls,5948,1122,0.18836892467504804,High
+Mourning dove,4028,252,0.06279292056835147,Moderate
+Barn swallow,3582,31,0.009213143381645396,Low
+Unknown bird - large,3320,1316,0.39466638995828945,Unknown species
+European starling,2804,153,0.054952458378430144,Moderate
+Sparrows,2699,57,0.021767466885136713,Low
+Killdeer,2229,73,0.03343074364637026,Low
+Horned lark,2164,34,0.01656856339775033,Low
+Rock pigeon,1988,288,0.1445148119824137,Moderate
+American kestrel,1988,45,0.023498875727433626,Low
+Canada goose,1706,949,0.551092550672472,Very high
+Red-tailed hawk,1702,471,0.2747884683279249,High
+Perching birds (y),1306,42,0.03332258104124187,Low
+Hawks,1287,307,0.2365613943846111,High
+American robin,1277,138,0.10808461253715244,Moderate
+Blackbirds,1204,84,0.07041318828487476,Moderate
+Cliff swallow,1192,5,0.005928830413107852,Low
+White-tailed deer,1192,1034,0.8549387314032069,Very high
+Swallows,950,11,0.013593548928543007,Low
+Chimney swift,929,14,0.017055576881650915,Low
+Eastern meadowlark,898,29,0.033971397015998606,Low
+Turkey vulture,864,504,0.5726083059510031,Very high
+Ring-billed gull,837,140,0.1659110180404746,High
+Ducks,827,302,0.35913310798192055,Very high
+Western meadowlark,709,27,0.04003531201740291,Low
+Doves,676,48,0.07210595181133149,Moderate
+Mallard,655,241,0.3602751740158322,Very high
+Herring gull,642,150,0.22988782849046333,High
+Tree swallow,604,1,0.005105356507510764,Low
+Brazilian free-tailed bat,559,6,0.014137724457144589,Low
+American barn owl,541,57,0.10550043219373746,Moderate
+Savannah sparrow,540,10,0.021760254394083422,Low
+Coyote,484,65,0.1333050445648546,Moderate
+Pacific golden-plover,479,15,0.034440365652678794,Low
+Yellow-rumped warbler,471,2,0.008524933728486185,Low
+Swainson's thrush,470,28,0.061603556042217796,Moderate
+Geese,421,243,0.5559767402736661,Very high
+Cedar waxwing,390,13,0.03703839624557736,Low
+White-throated sparrow,387,8,0.025026394252301513,Low
+New World vultures,370,231,0.597912160155607,Very high
+American crow,362,48,0.13137628916410135,Moderate
+Western cattle egret,360,47,0.1294361643702282,Moderate
+Bank swallow,342,2,0.01156282447703513,Low
+Microbats,342,6,0.022612548233941206,Low
+Unknown bird or bat,334,10,0.034423001301374906,Unknown species
+Hermit thrush,331,10,0.034717214987711444,Low
+Osprey,322,126,0.3748121124581483,Very high
+Great blue heron,302,104,0.3297693865238718,Very high
+Bald eagle,299,148,0.47080170050372017,Very high
+Laughing gull,296,27,0.09235994449584405,Moderate
+Owls,295,33,0.11170076971646577,Moderate
+Egrets,289,35,0.12034220861063663,Moderate
+Dark-eyed junco,277,2,0.014093408958541134,Low
+Eastern red bat,276,4,0.02089777858340107,Low
+Gray catbird,275,6,0.027748279527751583,Low
+Common nighthawk,272,6,0.028033364591392867,Low
+Red-eyed vireo,270,5,0.02477842227823006,Low
+Black vulture,269,182,0.6373209081684662,Very high
+White-headed gull complex,264,76,0.27530191007284055,High
+Song sparrow,253,3,0.018995393628889072,Low
+Snow bunting,241,6,0.03136299793366558,Low
+Red-winged blackbird,228,7,0.03703928411567224,Low
+Northern pintail,221,108,0.45720225087421873,Very high
+American pipit,209,1,0.013911539129636318,Low
+Ruby-crowned kinglet,204,0,0.009757778842351414,Low
+Common yellowthroat,202,2,0.018854695768859085,Low
+Purple martin,202,17,0.08642226333642666,Moderate
+Short-eared owl,200,16,0.08266246573039418,Moderate
+American coot,198,87,0.40910891037012254,Very high
+"Sandpipers, curlews, phalaropes, allies",193,18,0.094768743946886,Moderate
+Western sandpiper,190,8,0.0485035355270796,Low
+Peregrine falcon,178,32,0.1726552649529632,High
+Meadowlarks,176,3,0.026457869697381207,Low
+Ovenbird,163,4,0.03380187136987277,Low
+Snow goose,157,123,0.707264081698795,Very high
+Zebra dove,154,5,0.04129737046371676,Low
+Brown-headed cowbird,149,3,0.030684866631282347,Low
+Crows,143,21,0.14224381877721914,Moderate
+"Ducks, geese, swans",141,71,0.4545698289483647,Very high
+Vesper bats,141,2,0.02599840037693613,Low
+Wilson's warbler,137,0,0.013921926501189279,Low
+California gull,136,28,0.19349834910696614,High
+Red fox,135,6,0.05281124168184979,Low
+Lincoln's sparrow,134,3,0.03367365234212154,Low
+Sandhill crane,133,65,0.4391224997430504,Very high
+Western kingbird,132,3,0.03411672671504419,Low
+Snowy owl,130,29,0.20790494973791146,High
+Black-tailed jackrabbit,130,6,0.05457161640457811,Low
+Hoary bat,129,7,0.06164927825964239,Moderate
+Blackpoll warbler,124,1,0.022123211532546642,Low
+Chipping sparrow,124,2,0.029067655976991087,Low
+Double-crested cormorant,123,66,0.476823373850956,Very high
+Great horned owl,123,43,0.31598421301179525,High
+Spotted dove,122,4,0.04356156662455434,Low
+Swamp sparrow,122,3,0.036519313103427584,Low
+Least sandpiper,119,2,0.030113255112854075,Low
+Yellow-bellied sapsucker,118,11,0.0955488584107733,Moderate
+Free-tailed bats,117,0,0.015954324530559977,Low
+American redstart,116,1,0.023424576916814092,Low
+Yellow warbler,113,2,0.031471747824712154,Low
+House sparrow,113,4,0.04650934180967456,Low
+Wilson's snipe,109,11,0.10221505783478074,Moderate
+Upland sandpiper,105,8,0.08148593968549374,Moderate
+Northern shoveler,104,48,0.4047237295216671,Very high
+Franklin's gull,102,20,0.18185034803841574,High
+Swainson's hawk,100,27,0.24321452050572265,High
+House finch,99,1,0.026770945047787535,Low
+Scaly-breasted munia,99,1,0.026770945047787535,Low
+Scissor-tailed flycatcher,98,1,0.02699781746344675,Low
+Black-bellied plover,97,9,0.09560463641612578,Moderate
+Common grackle,97,7,0.07851061932210869,Moderate
+Palm warbler,94,0,0.01917317947970804,Low
+Gadwall,94,45,0.4139100215849712,Very high
+Fox sparrow,94,5,0.06303282860251506,Moderate
+Semipalmated sandpiper,92,1,0.028444129113274257,Low
+Striped skunk,91,2,0.03770939153771817,Low
+Wild turkey,91,32,0.30797966180798847,High
+Common myna,90,4,0.05623402236987924,Moderate
+Varied thrush,89,14,0.14849305009804328,Moderate
+American wigeon,88,43,0.41838650426561774,Very high
+Dunlin,86,9,0.1055258722706294,Moderate
+Mule deer,86,77,0.7470353062328935,Very high
+Green-winged teal,85,26,0.26843564248273066,High
+American goldfinch,85,0,0.020816594863683015,Low
+American golden-plover,84,7,0.08832444673737228,Moderate
+White-/golden-crown sparrow complex,83,4,0.060055752045502106,Moderate
+Burrowing owl,82,5,0.07044845549692859,Moderate
+Western gull,82,21,0.22731120059496782,High
+Glaucous-winged gull,81,31,0.3285717075315517,Very high
+Yellow-billed cuckoo,80,17,0.1918574246068672,High
+Wood thrush,80,6,0.08185742460686717,Moderate
+Big brown bat,79,0,0.022078206673603197,Low
+Silver-haired bat,77,1,0.03284270578027543,Low
+Brown pelican,75,34,0.38090255221775493,Very high
+Great egret,75,14,0.17037623642828126,High
+Greater white-fronted goose,74,55,0.608358962347731,Very high
+Tennessee warbler,73,0,0.023502607104158243,Low
+Western tanager,72,5,0.07810589631181214,Moderate
+Woodchuck,72,3,0.05636676587702953,Moderate
+American woodcock,72,6,0.08897546152920344,Moderate
+White-crowned sparrow,70,5,0.07984158289651908,Moderate
+Indigo bunting,70,0,0.02428602734096352,Low
+Lapland longspur,69,1,0.03579485910883951,Low
+Blue-gray gnatcatcher,69,0,0.024558904052659737,Low
+White-throated swift,69,3,0.05826676922119906,Moderate
+Blue-winged teal,69,32,0.38410946585041256,Very high
+Northern flicker,68,13,0.17256525523507632,High
+Grackles,67,13,0.17454876391593926,High
+Black-throated blue warbler,67,0,0.02512347655961743,Low
+Orange-crowned warbler,67,0,0.02512347655961743,Low
+Northern rough-winged swallow,67,1,0.03661772943318065,Low
+Virginia opossum,65,1,0.03747932306690255,Low
+Eurasian skylark,65,0,0.025714617184549607,Low
+"Finches, euphonias",63,2,0.050430632056466466,Low
+Veery,63,6,0.09862340314080381,Moderate
+Cooper's hawk,62,8,0.12421637147178922,Moderate
+New World wood-warblers,62,1,0.03885051781325264,Low
+Black-and-white warbler,62,1,0.03885051781325264,Low
+"Raptors: Hawks, eagles, vultures, kites, osprey, falcons, caracaras",62,22,0.2949480787888624,High
+Ring-necked pheasant,60,19,0.264821780758584,High
+Western flycatcher,60,0,0.027321780758583956,Low
+Thrushes,59,4,0.07830053747704704,Moderate
+Scarlet tanager,59,3,0.06564230962894578,Moderate
+Northern waterthrush,59,1,0.040325853932743246,Low
+White-winged dove,58,4,0.07930439052162457,Moderate
+Northern parula,58,0,0.02802233923957329,Low
+Northern harrier,58,5,0.0921249033421374,Moderate
+Warbling vireo,56,2,0.05507555869324627,Moderate
+Nashville warbler,55,0,0.029143232809156223,Low
+Raccoon,55,5,0.09580989947582289,Moderate
+Great black-backed gull,53,12,0.19432523918748926,High
+Northern house wren,53,1,0.04364030768063995,Low
+Lesser scaup,52,33,0.4886908675095378,Very high
+Chestnut munia,52,1,0.044246423065093285,Low
+Sora,52,8,0.1414686452873155,Moderate
+Gray-cheeked thrush,52,0,0.030357534176204397,Low
+Anhinga,51,30,0.45332031634770026,Very high
+Merlin,51,3,0.07303862620685517,Moderate
+Plovers,51,2,0.058954119164601644,Moderate
+Wood duck,51,22,0.3406442600096721,Very high
+Golden-crowned kinglet,50,0,0.031224892295524522,Low
+Herons,49,13,0.22008322406792344,High
+Northern mockingbird,48,3,0.07626091853951054,Moderate
+Rose-breasted grosbeak,48,1,0.046849153833628185,Low
+Magnolia warbler,47,0,0.032623021801294276,Low
+Wrens,47,1,0.047548394935622636,Low
+"Pigeons, doves",46,5,0.10887488576798056,Moderate
+Semipalmated plover,46,0,0.0331173100104048,Low
+Ruddy duck,44,23,0.39352722594823,Very high
+Grasshopper sparrow,44,2,0.06540222594822995,Moderate
+Ruby-throated hummingbird,43,0,0.03469432477280503,Low
+"Terns, noddies",43,3,0.08231337239185264,Moderate
+Eastern kingbird,43,1,0.0505673406458209,Low
+Domestic/feral dog,42,17,0.30944745904333415,High
+Pine siskin,41,2,0.06861872886371667,Moderate
+Rough-legged hawk,41,12,0.23255315509322486,High
+Shorebirds,41,3,0.08501217148666748,Moderate
+"Falcons, kestrels, falconets",41,5,0.11779905673256913,Moderate
+Vaux's swift,41,0,0.035831843617815023,Low
+Black-crowned night heron,40,9,0.18642904101144528,High
+Cave swallow,40,2,0.06976237434477861,Moderate
+Common raven,40,13,0.25309570767811196,High
+Red-shouldered hawk,38,8,0.17561624932218478,High
+Yellow-breasted chat,37,1,0.05589021860853889,Moderate
+Black-throated green warbler,37,0,0.03834635895941608,Low
+Bobolink,36,1,0.05688825822654851,Moderate
+Broad-winged hawk,36,20,0.39617397251226283,Very high
+Bonaparte's gull,36,3,0.09260254394083423,Moderate
+Lark bunting,36,2,0.07474540108369136,Moderate
+White-tailed kite,35,4,0.11246804473975848,Moderate
+Yellow-crowned night heron,35,10,0.22155895383066757,High
+Bay-breasted warbler,35,0,0.039740772012485756,Low
+Cuckoos,35,6,0.14883168110339484,Moderate
+Common loon,35,29,0.567013499285213,Very high
+Evening bat,35,0,0.039740772012485756,Low
+Vesper sparrow,34,1,0.058995230753457716,Moderate
+Boat-tailed grackle,34,1,0.058995230753457716,Moderate
+Eastern phoebe,34,1,0.058995230753457716,Moderate
+Short-billed gull,34,7,0.17010634186456883,High
+Chestnut-sided warbler,34,0,0.0404767122349392,Low
+Baltimore oriole,34,1,0.058995230753457716,Moderate
+Laysan albatross,33,8,0.19218382001295692,High
+Ring-necked duck,33,17,0.3619951407676739,Very high
+Pectoral sandpiper,33,7,0.17331589548465504,High
+Alder/willow flycatcher complex,32,1,0.061264278090129166,Moderate
+Least flycatcher,32,1,0.061264278090129166,Moderate
+Townsend's warbler,32,0,0.042033508859359935,Low
+Violet-green swallow,32,2,0.08049504732089839,Moderate
+Blue-headed vireo,32,3,0.09972581655166762,Moderate
+Greater sage-grouse,31,12,0.2781518129546415,High
+Snow goose/Ross's goose complex,31,24,0.5134459306017004,Very high
+Eurasian collared dove,31,3,0.10168122471934739,Moderate
+American white pelican,30,20,0.4437148492137344,Very high
+Eastern wood-pewee,30,0,0.043714849213734336,Low
+American black duck,30,9,0.22371484921373433,High
+Cape May warbler,29,0,0.04460698899360646,Rare species (n<30)
+Diving duck (Aythya),28,5,0.14970296793097326,Rare species (n<30)
+Cackling goose,28,17,0.3997029679309733,Rare species (n<30)
+Yellow bittern,28,0,0.0455363012643066,Rare species (n<30)
+Yellow-bellied flycatcher,28,1,0.06636963459763993,Rare species (n<30)
+Black-headed grosbeak,27,2,0.08905835022737695,Rare species (n<30)
+Field sparrow,27,0,0.046505158738015244,Rare species (n<30)
+Brant,27,16,0.3869306906529089,Rare species (n<30)
+Rabbits,27,0,0.046505158738015244,Rare species (n<30)
+White-tailed tropicbird,26,13,0.33012483610188514,Rare species (n<30)
+Green heron,26,3,0.11273353175405906,Rare species (n<30)
+Western/Clark's grebe complex,26,11,0.2866465752323199,Rare species (n<30)
+Tyrant (New World) flycatchers,26,0,0.04751614044971123,Rare species (n<30)
+Pied-billed grebe,26,6,0.17795092305840687,Rare species (n<30)
+Wilson's phalarope,25,8,0.2263498324597048,Rare species (n<30)
+Great crested flycatcher,25,3,0.1152387213485937,Rare species (n<30)
+Pine warbler,25,0,0.04857205468192704,Rare species (n<30)
+Brewer's sparrow,25,0,0.04857205468192704,Rare species (n<30)
+Sanderling,25,1,0.07079427690414926,Rare species (n<30)
+Band-tailed pigeon,25,9,0.24857205468192703,Rare species (n<30)
+Buff-breasted sandpiper,24,1,0.07240323774287992,Rare species (n<30)
+Blackburnian warbler,24,0,0.0496759650156072,Rare species (n<30)
+Mallard/American black duck complex,24,6,0.18603960137924355,Rare species (n<30)
+Great-tailed grackle,24,2,0.09513051047015265,Rare species (n<30)
+Hammond's flycatcher,23,0,0.05083122001597015,Rare species (n<30)
+Unknown terrestrial mammal,23,11,0.3066451735043422,Unknown species
+Canvasback,23,16,0.42292424327178413,Rare species (n<30)
+Canada warbler,23,0,0.05083122001597015,Rare species (n<30)
+Foxes,22,3,0.12347005858777897,Rare species (n<30)
+Alder flycatcher,22,0,0.05204148715920754,Rare species (n<30)
+Eastern cottontail,22,3,0.12347005858777897,Rare species (n<30)
+Ferruginous hawk,21,5,0.1752620112362614,Rare species (n<30)
+Common swift,21,2,0.10209127952894431,Rare species (n<30)
+Blue jay,21,1,0.07770103562650528,Rare species (n<30)
+Swifts,20,1,0.07964356151716792,Rare species (n<30)
+Marsh wren,20,1,0.07964356151716792,Rare species (n<30)
+Dickcissel,20,1,0.07964356151716792,Rare species (n<30)
+Snowy egret,20,6,0.20464356151716792,Rare species (n<30)
+Ruddy turnstone,20,0,0.05464356151716791,Rare species (n<30)
+Yellow-headed blackbird,19,5,0.1842498066842748,Rare species (n<30)
+Tundra swan,19,17,0.49194211437658253,Rare species (n<30)
+Golden eagle,19,8,0.2611728836073517,Rare species (n<30)
+Munias,19,0,0.05604467847914658,Rare species (n<30)
+Bufflehead,19,6,0.20989083232530042,Rare species (n<30)
+Baird's sandpiper,19,2,0.10732672976119786,Rare species (n<30)
+White-tailed jackrabbit,19,0,0.05604467847914658,Rare species (n<30)
+Loggerhead shrike,19,0,0.05604467847914658,Rare species (n<30)
+Virginia rail,18,1,0.08383532791280833,Rare species (n<30)
+Cattle,18,18,0.53120374896544,Rare species (n<30)
+Rufous hummingbird,18,0,0.05751953843912412,Rare species (n<30)
+MacGillivray's warbler,18,0,0.05751953843912412,Rare species (n<30)
+Crested caracara,18,8,0.2680458542285978,Rare species (n<30)
+Turtles,18,0,0.05751953843912412,Rare species (n<30)
+Lesser nighthawk,18,0,0.05751953843912412,Rare species (n<30)
+Gray partridge,18,4,0.16278269633386097,Rare species (n<30)
+Glaucous gull,18,4,0.16278269633386097,Rare species (n<30)
+American bittern,17,8,0.27529033677531667,Rare species (n<30)
+American tree sparrow,17,0,0.05907412055910045,Rare species (n<30)
+White-faced ibis,17,13,0.4104254719104518,Rare species (n<30)
+Mountain bluebird,17,1,0.08610114758612748,Rare species (n<30)
+Spotted sandpiper,17,2,0.1131281746131545,Rare species (n<30)
+Little brown bat,17,0,0.05907412055910045,Rare species (n<30)
+Deer,17,14,0.4374524989374789,Rare species (n<30)
+Western grebe,16,10,0.3384928461301866,Rare species (n<30)
+Kentucky warbler,16,0,0.060715068352408794,Rare species (n<30)
+Common gray fox,16,2,0.11627062390796435,Rare species (n<30)
+Winter wren,16,0,0.060715068352408794,Rare species (n<30)
+Wood stork,16,7,0.2551595127968532,Rare species (n<30)
+Black noddy,16,0,0.060715068352408794,Rare species (n<30)
+Hooded merganser,15,6,0.23387835601962048,Rare species (n<30)
+Prairie warbler,15,0,0.062449784591049044,Rare species (n<30)
+Acadian flycatcher,15,0,0.062449784591049044,Rare species (n<30)
+Brown thrasher,14,2,0.12311007237313873,Rare species (n<30)
+Willow flycatcher,14,0,0.06428654296137402,Rare species (n<30)
+Gopher tortoise,14,0,0.06428654296137402,Rare species (n<30)
+Golden-crowned sparrow,14,0,0.06428654296137402,Rare species (n<30)
+Mottled duck,14,6,0.24075713119666814,Rare species (n<30)
+Black-billed cuckoo,14,1,0.09369830766725637,Rare species (n<30)
+Prairie falcon,13,1,0.0965376503238399,Rare species (n<30)
+Seminole bat,13,0,0.0662346200208096,Rare species (n<30)
+Sharp-tailed grouse,13,1,0.0965376503238399,Rare species (n<30)
+Redhead,13,10,0.36926492305111264,Rare species (n<30)
+Barred owl,13,1,0.0965376503238399,Rare species (n<30)
+Lesser yellowlegs,13,7,0.2783558321420217,Rare species (n<30)
+Tri-colored bat,13,0,0.0662346200208096,Rare species (n<30)
+White ibis,13,3,0.1571437109299005,Rare species (n<30)
+Black-billed magpie,13,3,0.1571437109299005,Rare species (n<30)
+Red-necked phalarope,13,2,0.1268406806268702,Rare species (n<30)
+Pigeons,13,1,0.0965376503238399,Rare species (n<30)
+Brewer's blackbird,13,2,0.1268406806268702,Rare species (n<30)
+Short-billed dowitcher,12,5,0.2245544518964599,Rare species (n<30)
+Common ground dove,12,0,0.0683044518964599,Rare species (n<30)
+"Falcons, caracaras",12,2,0.1308044518964599,Rare species (n<30)
+Chuck-will's-widow,12,1,0.0995544518964599,Rare species (n<30)
+Eastern towhee,12,1,0.0995544518964599,Rare species (n<30)
+Eared grebe,12,5,0.2245544518964599,Rare species (n<30)
+Greater yellowlegs,12,5,0.2245544518964599,Rare species (n<30)
+Purple finch,12,0,0.0683044518964599,Rare species (n<30)
+Rails,12,1,0.0995544518964599,Rare species (n<30)
+Nightjars,12,0,0.0683044518964599,Rare species (n<30)
+Clay-colored sparrow,12,0,0.0683044518964599,Rare species (n<30)
+American alligator,12,3,0.1620544518964599,Rare species (n<30)
+Great frigatebird,12,4,0.1933044518964599,Rare species (n<30)
+Bonin petrel,12,0,0.0683044518964599,Rare species (n<30)
+Wapiti (elk),12,12,0.4433044518964599,Rare species (n<30)
+Lark sparrow,12,2,0.1308044518964599,Rare species (n<30)
+Zenaida dove,12,1,0.0995544518964599,Rare species (n<30)
+Green iguana,11,0,0.07050782131247472,Rare species (n<30)
+Eastern bluebird,11,0,0.07050782131247472,Rare species (n<30)
+Ash-throated flycatcher,11,0,0.07050782131247472,Rare species (n<30)
+Megabats,11,2,0.1350239503447328,Rare species (n<30)
+Mississippi kite,11,0,0.07050782131247472,Rare species (n<30)
+Black-capped chickadee,11,0,0.07050782131247472,Rare species (n<30)
+Pronghorn,11,10,0.39308846647376505,Rare species (n<30)
+Summer tanager,11,0,0.07050782131247472,Rare species (n<30)
+Philadelphia vireo,11,0,0.07050782131247472,Rare species (n<30)
+Red-throated loon,11,7,0.29631427292537793,Rare species (n<30)
+Blue-billed white tern,10,2,0.13952474868955722,Rare species (n<30)
+Nine-banded armadillo,10,1,0.10619141535622388,Rare species (n<30)
+Sharp-shinned hawk,10,2,0.13952474868955722,Rare species (n<30)
+Black-bellied whistling-duck,10,6,0.2728580820228906,Rare species (n<30)
+Orchard oriole,10,0,0.07285808202289056,Rare species (n<30)
+Magnificent frigatebird,10,4,0.2061914153562239,Rare species (n<30)
+Least tern,10,0,0.07285808202289056,Rare species (n<30)
+Tropicbirds,10,7,0.3061914153562239,Rare species (n<30)
+Brown noddy,10,0,0.07285808202289056,Rare species (n<30)
+Western bluebird,10,1,0.10619141535622388,Rare species (n<30)
+North American porcupine,10,0,0.07285808202289056,Rare species (n<30)
+Domestic/feral cat,10,0,0.07285808202289056,Rare species (n<30)
+Caspian tern,10,2,0.13952474868955722,Rare species (n<30)
+Horned grebe,9,5,0.24778422278230058,Rare species (n<30)
+Anna's hummingbird,9,0,0.0753704296788523,Rare species (n<30)
+Yellow-throated warbler,9,0,0.0753704296788523,Rare species (n<30)
+Blue grosbeak,9,1,0.10985318829954195,Rare species (n<30)
+Northern bobwhite,9,3,0.17881870554092127,Rare species (n<30)
+Common snapping turtle,9,0,0.0753704296788523,Rare species (n<30)
+Greater scaup,9,4,0.21330146416161092,Rare species (n<30)
+Mourning warbler,9,0,0.0753704296788523,Rare species (n<30)
+Redpoll,9,0,0.0753704296788523,Rare species (n<30)
+Long-billed dowitcher,9,1,0.10985318829954195,Rare species (n<30)
+Say's phoebe,9,0,0.0753704296788523,Rare species (n<30)
+Common wood-pigeon,9,1,0.10985318829954195,Rare species (n<30)
+Black-headed gull,8,0,0.07806223073881131,Rare species (n<30)
+Sedge wren,8,1,0.11377651645309703,Rare species (n<30)
+Common tern,8,1,0.11377651645309703,Rare species (n<30)
+Whimbrel,8,2,0.14949080216738272,Rare species (n<30)
+Woodpeckers,8,1,0.11377651645309703,Rare species (n<30)
+White-eyed vireo,8,0,0.07806223073881131,Rare species (n<30)
+Hummingbirds,8,0,0.07806223073881131,Rare species (n<30)
+Antillean palm swift,8,0,0.07806223073881131,Rare species (n<30)
+Hermit warbler,8,0,0.07806223073881131,Rare species (n<30)
+Common waxbill,8,0,0.07806223073881131,Rare species (n<30)
+Grebes,7,2,0.15502749854395248,Rare species (n<30)
+"Herons, egrets, bitterns",7,0,0.0809534244698784,Rare species (n<30)
+Black tern,7,0,0.0809534244698784,Rare species (n<30)
+Black skimmer,7,1,0.11799046150691543,Rare species (n<30)
+Moose,7,6,0.3031756466921006,Rare species (n<30)
+Pelicans,7,3,0.19206453558098951,Rare species (n<30)
+Cinnamon teal,7,5,0.2661386096550636,Rare species (n<30)
+Eastern whip-poor-will,7,0,0.0809534244698784,Rare species (n<30)
+Long-eared owl,7,4,0.22910157261802655,Rare species (n<30)
+Swine (pigs),7,6,0.3031756466921006,Rare species (n<30)
+Eagles,7,3,0.19206453558098951,Rare species (n<30)
+Northern yellow bat,7,0,0.0809534244698784,Rare species (n<30)
+"Plovers, lapwings",7,0,0.0809534244698784,Rare species (n<30)
+Eurasian kestrel,7,1,0.11799046150691543,Rare species (n<30)
+Willow ptarmigan,7,3,0.19206453558098951,Rare species (n<30)
+Black-tailed prairie dog,7,0,0.0809534244698784,Rare species (n<30)
+Worm-eating warbler,7,1,0.11799046150691543,Rare species (n<30)
+Green-tailed towhee,7,1,0.11799046150691543,Rare species (n<30)
+"Crows, ravens",7,2,0.15502749854395248,Rare species (n<30)
+"Kites, eagles, hawks",6,0,0.08406701771871987,Rare species (n<30)
+Little blue heron,6,1,0.12252855618025833,Rare species (n<30)
+Lesser black-backed gull,6,3,0.19945163310333525,Rare species (n<30)
+Common goldeneye,6,4,0.2379131715648737,Rare species (n<30)
+Common box turtle,6,0,0.08406701771871987,Rare species (n<30)
+Yellow-billed magpie,6,0,0.08406701771871987,Rare species (n<30)
+Hooded warbler,6,1,0.12252855618025833,Rare species (n<30)
+Blue-winged/cinnamon/green-winged teal complex,6,4,0.2379131715648737,Rare species (n<30)
+Harris's sparrow,6,0,0.08406701771871987,Rare species (n<30)
+Red-naped sapsucker,6,3,0.19945163310333525,Rare species (n<30)
+Western wood-pewee,6,0,0.08406701771871987,Rare species (n<30)
+Northern saw-whet owl,6,2,0.16099009464179678,Rare species (n<30)
+Cassin's vireo,6,0,0.08406701771871987,Rare species (n<30)
+Connecticut warbler,6,0,0.08406701771871987,Rare species (n<30)
+Solitary sandpiper,6,1,0.12252855618025833,Rare species (n<30)
+New World quail,6,0,0.08406701771871987,Rare species (n<30)
+Forster's tern,6,0,0.08406701771871987,Rare species (n<30)
+Long-tailed duck,6,4,0.2379131715648737,Rare species (n<30)
+Belted kingfisher,5,0,0.08742969842746867,Rare species (n<30)
+Black francolin,5,0,0.08742969842746867,Rare species (n<30)
+Black-throated sparrow,5,0,0.08742969842746867,Rare species (n<30)
+Black-necked stilt,5,0,0.08742969842746867,Rare species (n<30)
+Inca dove,5,0,0.08742969842746867,Rare species (n<30)
+"Lagomorphs (rabbits, hares)",5,2,0.16742969842746866,Rare species (n<30)
+Ibises,5,0,0.08742969842746867,Rare species (n<30)
+Lazuli bunting,5,0,0.08742969842746867,Rare species (n<30)
+LeConte's sparrow,5,0,0.08742969842746867,Rare species (n<30)
+Tricolored heron,5,0,0.08742969842746867,Rare species (n<30)
+Yellow-throated vireo,5,0,0.08742969842746867,Rare species (n<30)
+Pacific wren,5,0,0.08742969842746867,Rare species (n<30)
+Hawaiian duck,5,0,0.08742969842746867,Rare species (n<30)
+Common poorwill,5,0,0.08742969842746867,Rare species (n<30)
+Red-breasted merganser,5,2,0.16742969842746866,Rare species (n<30)
+Red-breasted nuthatch,5,0,0.08742969842746867,Rare species (n<30)
+Desert cottontail,5,0,0.08742969842746867,Rare species (n<30)
+Southern lapwing,5,2,0.16742969842746866,Rare species (n<30)
+Gray flycatcher,5,0,0.08742969842746867,Rare species (n<30)
+Royal tern,5,1,0.12742969842746865,Rare species (n<30)
+Bullock's oriole,5,0,0.08742969842746867,Rare species (n<30)
+Smith's longspur,5,0,0.08742969842746867,Rare species (n<30)
+Red avadavat,5,0,0.08742969842746867,Rare species (n<30)
+Red crossbill,5,1,0.12742969842746865,Rare species (n<30)
+Rusty blackbird,5,0,0.08742969842746867,Rare species (n<30)
+Snakes,5,0,0.08742969842746867,Rare species (n<30)
+Eurasian buzzard,4,1,0.13273926919527987,Rare species (n<30)
+Canids,4,1,0.13273926919527987,Rare species (n<30)
+Bell's sparrow,4,0,0.0910726025286132,Rare species (n<30)
+Horse,4,4,0.25773926919527984,Rare species (n<30)
+Indian silverbill,4,0,0.0910726025286132,Rare species (n<30)
+Townsend's solitaire,4,2,0.17440593586194653,Rare species (n<30)
+Hooded oriole,4,0,0.0910726025286132,Rare species (n<30)
+Black-footed albatross,4,1,0.13273926919527987,Rare species (n<30)
+Lesser goldfinch,4,0,0.0910726025286132,Rare species (n<30)
+Roseate spoonbill,4,1,0.13273926919527987,Rare species (n<30)
+Sprague's pipit,4,0,0.0910726025286132,Rare species (n<30)
+Collared peccary,4,2,0.17440593586194653,Rare species (n<30)
+Swallow-tailed kite,4,1,0.13273926919527987,Rare species (n<30)
+Gray francolin,4,1,0.13273926919527987,Rare species (n<30)
+Sooty tern,4,1,0.13273926919527987,Rare species (n<30)
+Nelson's sparrow,4,0,0.0910726025286132,Rare species (n<30)
+Mute swan,4,2,0.17440593586194653,Rare species (n<30)
+Prothonotary warbler,4,0,0.0910726025286132,Rare species (n<30)
+Common chaffinch,4,0,0.0910726025286132,Rare species (n<30)
+Common merganser,4,2,0.17440593586194653,Rare species (n<30)
+Diamondback terrapin,4,0,0.0910726025286132,Rare species (n<30)
+Parrots,4,0,0.0910726025286132,Rare species (n<30)
+Red-vented bulbul,4,0,0.0910726025286132,Rare species (n<30)
+Downy woodpecker,4,0,0.0910726025286132,Rare species (n<30)
+Red-bellied woodpecker,4,0,0.0910726025286132,Rare species (n<30)
+Monk parakeet,4,0,0.0910726025286132,Rare species (n<30)
+Gunnison's prairie dog,4,0,0.0910726025286132,Rare species (n<30)
+Hawaiian goose,4,1,0.13273926919527987,Rare species (n<30)
+American avocet,4,1,0.13273926919527987,Rare species (n<30)
+Black swift,4,0,0.0910726025286132,Rare species (n<30)
+Black kite,4,3,0.21607260252861318,Rare species (n<30)
+American black bear,3,0,0.09503228089942246,Rare species (n<30)
+White-tailed prairie dog,3,0,0.09503228089942246,Rare species (n<30)
+Arctic tern,3,1,0.13851054176898767,Rare species (n<30)
+White-winged scoter,3,3,0.22546706350811813,Rare species (n<30)
+White-winged crossbill,3,1,0.13851054176898767,Rare species (n<30)
+White-rumped sandpiper,3,0,0.09503228089942246,Rare species (n<30)
+"Waxbills, mannikins, parrotfinches",3,0,0.09503228089942246,Rare species (n<30)
+Wedge-tailed shearwater,3,0,0.09503228089942246,Rare species (n<30)
+Black-throated gray warbler,3,0,0.09503228089942246,Rare species (n<30)
+Willet,3,0,0.09503228089942246,Rare species (n<30)
+Tropical kingbird,3,0,0.09503228089942246,Rare species (n<30)
+Black-headed gull complex,3,0,0.09503228089942246,Rare species (n<30)
+Florida softshell turtle,3,1,0.13851054176898767,Rare species (n<30)
+Saffron finch,3,0,0.09503228089942246,Rare species (n<30)
+Gray kingbird,3,0,0.09503228089942246,Rare species (n<30)
+Surf scoter,3,1,0.13851054176898767,Rare species (n<30)
+Orioles,3,0,0.09503228089942246,Rare species (n<30)
+Eastern screech-owl,3,2,0.1819888026385529,Rare species (n<30)
+Dusky flycatcher,3,0,0.09503228089942246,Rare species (n<30)
+Painted bunting,3,0,0.09503228089942246,Rare species (n<30)
+Least bittern,3,0,0.09503228089942246,Rare species (n<30)
+Caribou,3,2,0.1819888026385529,Rare species (n<30)
+Ptarmigans,3,1,0.13851054176898767,Rare species (n<30)
+Sage thrasher,3,0,0.09503228089942246,Rare species (n<30)
+Northern cardinal,3,0,0.09503228089942246,Rare species (n<30)
+Eurasian wigeon,3,1,0.13851054176898767,Rare species (n<30)
+Pond slider,3,0,0.09503228089942246,Rare species (n<30)
+Pocketed free-tailed bat,3,0,0.09503228089942246,Rare species (n<30)
+Common gull,3,0,0.09503228089942246,Rare species (n<30)
+Carolina wren,3,1,0.13851054176898767,Rare species (n<30)
+Louisiana waterthrush,3,1,0.13851054176898767,Rare species (n<30)
+Yellow-legged gull,3,3,0.22546706350811813,Rare species (n<30)
+Blue-and-white swallow,3,0,0.09503228089942246,Rare species (n<30)
+Yellow-bellied marmot,3,0,0.09503228089942246,Rare species (n<30)
+Hawaiian hawk,3,2,0.1819888026385529,Rare species (n<30)
+Black drongo,3,0,0.09503228089942246,Rare species (n<30)
+White-crested elaenia,3,1,0.13851054176898767,Rare species (n<30)
+Noddies,3,0,0.09503228089942246,Rare species (n<30)
+Common eider,3,3,0.22546706350811813,Rare species (n<30)
+Common gallinule,3,1,0.13851054176898767,Rare species (n<30)
+Chukar,3,0,0.09503228089942246,Rare species (n<30)
+Piping plover,3,1,0.13851054176898767,Rare species (n<30)
+Pallas's mastiff bat,3,0,0.09503228089942246,Rare species (n<30)
+Red-tailed tropicbird,3,1,0.13851054176898767,Rare species (n<30)
+Red-crested cardinal,3,0,0.09503228089942246,Rare species (n<30)
+Red knot,3,0,0.09503228089942246,Rare species (n<30)
+Marbled godwit,3,1,0.13851054176898767,Rare species (n<30)
+Mallard/mottled duck complex,3,1,0.13851054176898767,Rare species (n<30)
+Long-billed curlew,3,1,0.13851054176898767,Rare species (n<30)
+Grouse,2,1,0.14480647548575984,Rare species (n<30)
+Blue-winged warbler,2,0,0.0993519300312144,Rare species (n<30)
+Vireos,2,0,0.0993519300312144,Rare species (n<30)
+Brandt's cormorant,2,1,0.14480647548575984,Rare species (n<30)
+Wilson's plover,2,0,0.0993519300312144,Rare species (n<30)
+Northern hawk owl,2,0,0.0993519300312144,Rare species (n<30)
+Swans,2,1,0.14480647548575984,Rare species (n<30)
+"Swift, tree-swifts, hummingbirds",2,0,0.0993519300312144,Rare species (n<30)
+Emperor goose,2,1,0.14480647548575984,Rare species (n<30)
+Spotted towhee,2,0,0.0993519300312144,Rare species (n<30)
+Gopher snake,2,0,0.0993519300312144,Rare species (n<30)
+Sulphur-bellied flycatcher,2,1,0.14480647548575984,Rare species (n<30)
+California ground squirrel,2,0,0.0993519300312144,Rare species (n<30)
+Elegant tern,2,0,0.0993519300312144,Rare species (n<30)
+Cranes,2,1,0.14480647548575984,Rare species (n<30)
+Costa's hummingbird,2,0,0.0993519300312144,Rare species (n<30)
+Budgerigar,2,0,0.0993519300312144,Rare species (n<30)
+Old World vultures,2,1,0.14480647548575984,Rare species (n<30)
+Eared dove,2,0,0.0993519300312144,Rare species (n<30)
+Double-striped thick-knee,2,0,0.0993519300312144,Rare species (n<30)
+Egyptian free-tailed bat,2,0,0.0993519300312144,Rare species (n<30)
+Bohemian waxwing,2,0,0.0993519300312144,Rare species (n<30)
+Brown booby,2,0,0.0993519300312144,Rare species (n<30)
+White-crowned pigeon,2,0,0.0993519300312144,Rare species (n<30)
+Black-chinned hummingbird,2,0,0.0993519300312144,Rare species (n<30)
+Trumpeter swan,2,2,0.1902610209403053,Rare species (n<30)
+Western barn owl,2,1,0.14480647548575984,Rare species (n<30)
+American badger,2,0,0.0993519300312144,Rare species (n<30)
+Flammulated owl,2,1,0.14480647548575984,Rare species (n<30)
+Kit fox,2,0,0.0993519300312144,Rare species (n<30)
+Purple heron,2,1,0.14480647548575984,Rare species (n<30)
+Pallid swift,2,0,0.0993519300312144,Rare species (n<30)
+Cormorants,2,1,0.14480647548575984,Rare species (n<30)
+Red-breasted sapsucker,2,0,0.0993519300312144,Rare species (n<30)
+"Quails, pheasants",2,1,0.14480647548575984,Rare species (n<30)
+Red-necked grebe,2,2,0.1902610209403053,Rare species (n<30)
+Purple gallinule,2,1,0.14480647548575984,Rare species (n<30)
+Clapper rail,2,0,0.0993519300312144,Rare species (n<30)
+Carrion crow,2,1,0.14480647548575984,Rare species (n<30)
+Carolina chickadee,2,0,0.0993519300312144,Rare species (n<30)
+Small Indian mongoose,2,0,0.0993519300312144,Rare species (n<30)
+Short-tailed hawk,2,1,0.14480647548575984,Rare species (n<30)
+Skunks,2,0,0.0993519300312144,Rare species (n<30)
+King rail,2,0,0.0993519300312144,Rare species (n<30)
+Kentish plover,2,0,0.0993519300312144,Rare species (n<30)
+Loons,2,1,0.14480647548575984,Rare species (n<30)
+Japanese white-eye,2,0,0.0993519300312144,Rare species (n<30)
+Lawrence's goldfinch,2,0,0.0993519300312144,Rare species (n<30)
+Scaly-naped pigeon,2,0,0.0993519300312144,Rare species (n<30)
+Common pipistrelle,2,0,0.0993519300312144,Rare species (n<30)
+Long-legged myotis,2,0,0.0993519300312144,Rare species (n<30)
+Muscovy duck,2,1,0.14480647548575984,Rare species (n<30)
+Cassin's finch,2,0,0.0993519300312144,Rare species (n<30)
+African silverbill,2,0,0.0993519300312144,Rare species (n<30)
+Rock sandpiper,2,0,0.0993519300312144,Rare species (n<30)
+Mountain chickadee,2,0,0.0993519300312144,Rare species (n<30)
+African collared dove,2,0,0.0993519300312144,Rare species (n<30)
+Indian flying fox,2,1,0.14480647548575984,Rare species (n<30)
+Yuma myotis,2,0,0.0993519300312144,Rare species (n<30)
+Hudsonian godwit,2,1,0.14480647548575984,Rare species (n<30)
+Great cormorant,2,1,0.14480647548575984,Rare species (n<30)
+Glossy ibis,2,1,0.14480647548575984,Rare species (n<30)
+Helmeted guineafowl,2,1,0.14480647548575984,Rare species (n<30)
+Nacunda nighthawk,2,0,0.0993519300312144,Rare species (n<30)
+Gull-billed tern,2,0,0.0993519300312144,Rare species (n<30)
+Hares,2,0,0.0993519300312144,Rare species (n<30)
+"Gulls, terns, kittiwakes",2,0,0.0993519300312144,Rare species (n<30)
+Western mastiff bat,2,1,0.14480647548575984,Rare species (n<30)
+Bicknell's thrush,2,0,0.0993519300312144,Rare species (n<30)
+Western pipistrelle,1,0,0.10408297431841508,Rare species (n<30)
+Western rat snake,1,0,0.10408297431841508,Rare species (n<30)
+Western red bat,1,0,0.10408297431841508,Rare species (n<30)
+Black phoebe,1,0,0.10408297431841508,Rare species (n<30)
+Black redstart,1,0,0.10408297431841508,Rare species (n<30)
+Big free-tailed bat,1,0,0.10408297431841508,Rare species (n<30)
+Western screech-owl,1,0,0.10408297431841508,Rare species (n<30)
+Western yellow bat,1,0,0.10408297431841508,Rare species (n<30)
+White stork,1,1,0.15170202193746268,Rare species (n<30)
+White-bellied sea-eagle,1,1,0.15170202193746268,Rare species (n<30)
+White-breasted nuthatch,1,0,0.10408297431841508,Rare species (n<30)
+Heermann's gull,1,0,0.10408297431841508,Rare species (n<30)
+Gyrfalcon,1,0,0.10408297431841508,Rare species (n<30)
+Hairy woodpecker,1,0,0.10408297431841508,Rare species (n<30)
+Harris's hawk,1,0,0.10408297431841508,Rare species (n<30)
+Greater prairie chicken,1,0,0.10408297431841508,Rare species (n<30)
+Greater spotted eagle,1,1,0.15170202193746268,Rare species (n<30)
+Mynas,1,1,0.15170202193746268,Rare species (n<30)
+McKay's bunting,1,0,0.10408297431841508,Rare species (n<30)
+Meadow pipit,1,0,0.10408297431841508,Rare species (n<30)
+Medium egret,1,0,0.10408297431841508,Rare species (n<30)
+Bar-tailed godwit,1,0,0.10408297431841508,Rare species (n<30)
+Bare-eyed pigeon,1,0,0.10408297431841508,Rare species (n<30)
+Bats,1,1,0.15170202193746268,Rare species (n<30)
+Bell's vireo,1,0,0.10408297431841508,Rare species (n<30)
+Indian pipistrelle,1,0,0.10408297431841508,Rare species (n<30)
+Island canary,1,0,0.10408297431841508,Rare species (n<30)
+Jamaican fruit bat,1,0,0.10408297431841508,Rare species (n<30)
+Horned puffin,1,0,0.10408297431841508,Rare species (n<30)
+Hume's short-toed lark,1,0,0.10408297431841508,Rare species (n<30)
+Gray sac-winged bat,1,0,0.10408297431841508,Rare species (n<30)
+Gray-crowned rosy-finch,1,0,0.10408297431841508,Rare species (n<30)
+Gray-headed chickadee,1,0,0.10408297431841508,Rare species (n<30)
+Great crested grebe,1,0,0.10408297431841508,Rare species (n<30)
+Tree pipit,1,0,0.10408297431841508,Rare species (n<30)
+Tricolored blackbird,1,0,0.10408297431841508,Rare species (n<30)
+Black-faced bunting,1,0,0.10408297431841508,Rare species (n<30)
+Yellow-headed caracara,1,0,0.10408297431841508,Rare species (n<30)
+Alpine swift,1,0,0.10408297431841508,Rare species (n<30)
+Yellow-browed warbler,1,0,0.10408297431841508,Rare species (n<30)
+Yellow-chevroned parakeet,1,0,0.10408297431841508,Rare species (n<30)
+Allen's hummingbird,1,0,0.10408297431841508,Rare species (n<30)
+Yellow-fronted canary,1,0,0.10408297431841508,Rare species (n<30)
+Western house-martin,1,0,0.10408297431841508,Rare species (n<30)
+Domestic sheep,1,1,0.15170202193746268,Rare species (n<30)
+Naked-rumped tomb bat,1,0,0.10408297431841508,Rare species (n<30)
+Nanday parakeet,1,0,0.10408297431841508,Rare species (n<30)
+Neotropic cormorant,1,0,0.10408297431841508,Rare species (n<30)
+Muskrat,1,0,0.10408297431841508,Rare species (n<30)
+Rock ptarmigan,1,1,0.15170202193746268,Rare species (n<30)
+Rock wren,1,0,0.10408297431841508,Rare species (n<30)
+Rook,1,0,0.10408297431841508,Rare species (n<30)
+Common cuckoo,1,0,0.10408297431841508,Rare species (n<30)
+Checkered garter snake,1,0,0.10408297431841508,Rare species (n<30)
+Chestnut-collared longspur,1,0,0.10408297431841508,Rare species (n<30)
+Red-wattled lapwing,1,0,0.10408297431841508,Rare species (n<30)
+Redwing,1,0,0.10408297431841508,Rare species (n<30)
+River otter,1,1,0.15170202193746268,Rare species (n<30)
+Song thrush,1,0,0.10408297431841508,Rare species (n<30)
+Sooty mustached bat,1,0,0.10408297431841508,Rare species (n<30)
+South American snipe,1,0,0.10408297431841508,Rare species (n<30)
+Spotted bat,1,0,0.10408297431841508,Rare species (n<30)
+Broad-eared bat,1,0,0.10408297431841508,Rare species (n<30)
+Snowy plover,1,0,0.10408297431841508,Rare species (n<30)
+Scaled quail,1,0,0.10408297431841508,Rare species (n<30)
+Lawrence's warbler,1,0,0.10408297431841508,Rare species (n<30)
+Java sparrow,1,0,0.10408297431841508,Rare species (n<30)
+Kelaart's pipistrelle,1,0,0.10408297431841508,Rare species (n<30)
+Kites,1,0,0.10408297431841508,Rare species (n<30)
+Long-tailed jaeger,1,0,0.10408297431841508,Rare species (n<30)
+"Longspurs, snow buntings",1,0,0.10408297431841508,Rare species (n<30)
+Mauritian tomb bat,1,0,0.10408297431841508,Rare species (n<30)
+Gambel's quail,1,0,0.10408297431841508,Rare species (n<30)
+Garden warbler,1,0,0.10408297431841508,Rare species (n<30)
+Long-billed thrasher,1,0,0.10408297431841508,Rare species (n<30)
+Fish crow,1,0,0.10408297431841508,Rare species (n<30)
+Corn snake,1,0,0.10408297431841508,Rare species (n<30)
+Parasitic jaeger,1,0,0.10408297431841508,Rare species (n<30)
+Partridges,1,0,0.10408297431841508,Rare species (n<30)
+Red-legged partridge,1,0,0.10408297431841508,Rare species (n<30)
+Red-necked stint,1,0,0.10408297431841508,Rare species (n<30)
+Red-footed booby,1,0,0.10408297431841508,Rare species (n<30)
+Red-legged kittiwake,1,0,0.10408297431841508,Rare species (n<30)
+Fork-tailed storm-petrel,1,0,0.10408297431841508,Rare species (n<30)
+Eurasian coot,1,0,0.10408297431841508,Rare species (n<30)
+Eurasian curlew,1,1,0.15170202193746268,Rare species (n<30)
+Eurasian moorhen,1,1,0.15170202193746268,Rare species (n<30)
+Eurasian siskin,1,0,0.10408297431841508,Rare species (n<30)
+European goldfinch,1,0,0.10408297431841508,Rare species (n<30)
+Evening grosbeak,1,0,0.10408297431841508,Rare species (n<30)
+Northern fulmar,1,0,0.10408297431841508,Rare species (n<30)
+Northern lapwing,1,1,0.15170202193746268,Rare species (n<30)
+Florida bonneted bat,1,0,0.10408297431841508,Rare species (n<30)
+Flying foxes,1,0,0.10408297431841508,Rare species (n<30)
+Shearwaters,1,0,0.10408297431841508,Rare species (n<30)
+Ross's goose,1,0,0.10408297431841508,Rare species (n<30)
+Ruddy ground dove,1,0,0.10408297431841508,Rare species (n<30)
+Rufous-tailed robin,1,0,0.10408297431841508,Rare species (n<30)
+Swainson's warbler,1,0,0.10408297431841508,Rare species (n<30)
+Thick-billed kingbird,1,0,0.10408297431841508,Rare species (n<30)
+Thick-billed longspur,1,0,0.10408297431841508,Rare species (n<30)
+Thirteen-lined ground squirrel,1,0,0.10408297431841508,Rare species (n<30)
+Spotted flycatcher,1,0,0.10408297431841508,Rare species (n<30)
+Surfbird,1,1,0.15170202193746268,Rare species (n<30)
+Bushtit,1,0,0.10408297431841508,Rare species (n<30)
+Cactus wren,1,0,0.10408297431841508,Rare species (n<30)
+California myotis,1,0,0.10408297431841508,Rare species (n<30)
+California towhee,1,0,0.10408297431841508,Rare species (n<30)
+Great gray owl,1,1,0.15170202193746268,Rare species (n<30)
+Hooded crow,1,1,0.15170202193746268,Rare species (n<30)
+Golden-winged warbler,1,0,0.10408297431841508,Rare species (n<30)
+Gray heron,1,1,0.15170202193746268,Rare species (n<30)
+Lilac-crowned parrot,1,0,0.10408297431841508,Rare species (n<30)
+Olive-throated parakeet,1,0,0.10408297431841508,Rare species (n<30)
+Oriental plover,1,0,0.10408297431841508,Rare species (n<30)
+Pacific loon,1,1,0.15170202193746268,Rare species (n<30)
+Painted turtle,1,0,0.10408297431841508,Rare species (n<30)
+Northern shrike,1,0,0.10408297431841508,Rare species (n<30)
+Olivaceous elaenia,1,0,0.10408297431841508,Rare species (n<30)
+Olive-backed pipit,1,0,0.10408297431841508,Rare species (n<30)
+Olive-sided flycatcher,1,0,0.10408297431841508,Rare species (n<30)
+Eastern diamondback rattlesnake,1,0,0.10408297431841508,Rare species (n<30)
+Eastern small-footed myotis,1,0,0.10408297431841508,Rare species (n<30)
+Egyptian goose,1,0,0.10408297431841508,Rare species (n<30)
+Eastern cattle egret,1,0,0.10408297431841508,Rare species (n<30)
+Perching birds (z),1,0,0.10408297431841508,Rare species (n<30)
+Philippine collared dove,1,0,0.10408297431841508,Rare species (n<30)
+Philippine duck,1,1,0.15170202193746268,Rare species (n<30)
+Picazuro pigeon,1,0,0.10408297431841508,Rare species (n<30)
+Pin-tailed snipe,1,0,0.10408297431841508,Rare species (n<30)
+Pine grosbeak,1,0,0.10408297431841508,Rare species (n<30)
+Couch's kingbird,1,0,0.10408297431841508,Rare species (n<30)
+Coypu (nutria),1,0,0.10408297431841508,Rare species (n<30)
+Little owl,1,0,0.10408297431841508,Rare species (n<30)
+Little red flying fox,1,0,0.10408297431841508,Rare species (n<30)
+Little swift,1,0,0.10408297431841508,Rare species (n<30)
+Loggerhead kingbird,1,0,0.10408297431841508,Rare species (n<30)
+Lesser bulldog bat,1,0,0.10408297431841508,Rare species (n<30)
+Kuhl's pipistrelle,1,0,0.10408297431841508,Rare species (n<30)
+Ladder-backed woodpecker,1,1,0.15170202193746268,Rare species (n<30)
+Lappet-faced vulture,1,1,0.15170202193746268,Rare species (n<30)
+Broad-tailed hummingbird,1,0,0.10408297431841508,Rare species (n<30)
+Brown bear,1,1,0.15170202193746268,Rare species (n<30)
+Brown creeper,1,0,0.10408297431841508,Rare species (n<30)
+Brown-throated parakeet,1,0,0.10408297431841508,Rare species (n<30)
+Vega gull,1,1,0.15170202193746268,Rare species (n<30)
+Wedge-tailed eagle,1,1,0.15170202193746268,Rare species (n<30)
+Tropical mockingbird,1,0,0.10408297431841508,Rare species (n<30)
+"Blackbirds, meadowlarks, orioles",1,1,0.15170202193746268,Rare species (n<30)
+Black mastiff bat,1,1,0.15170202193746268,Rare species (n<30)
+White-nosed coati,1,0,0.10408297431841508,Rare species (n<30)
+Whooping crane,1,1,0.15170202193746268,Rare species (n<30)
+White-tufted grebe,1,0,0.10408297431841508,Rare species (n<30)
+White-tailed hawk,1,0,0.10408297431841508,Rare species (n<30)
+Antillean nighthawk,1,0,0.10408297431841508,Rare species (n<30)
+Band-rumped storm-petrel,1,0,0.10408297431841508,Rare species (n<30)
+Wilson/Common snipe complex,1,0,0.10408297431841508,Rare species (n<30)
+Angolan free-tailed bat,1,0,0.10408297431841508,Rare species (n<30)
+American oystercatcher,1,0,0.10408297431841508,Rare species (n<30)
+American mink,1,0,0.10408297431841508,Rare species (n<30)
+Baird's sparrow,1,0,0.10408297431841508,Rare species (n<30)
+Australian pelican,1,1,0.15170202193746268,Rare species (n<30)
