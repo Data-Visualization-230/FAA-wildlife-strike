@@ -4,6 +4,8 @@
 
 When an aircraft hits a bird or other animal, will the aircraft be damaged? This project analyzes the **FAA National Wildlife Strike Database (1990–2025)**, finds what drives damage, and builds a machine learning model that ranks strikes from most to least likely to cause damage. Results are presented in **Power BI**, **Streamlit** and **Tableau** dashboards.
 
+📄 **Full technical report:** [`DATA230_Report.pdf`](DATA230_Report.pdf) · 📊 **Slides:** [`DATA230_Final_Presentation (1).pptx`](<DATA230_Final_Presentation (1).pptx>)
+
 ---
 
 ## Key results
@@ -54,6 +56,7 @@ FAA-wildlife-strike/
 ├── tableau_dashboard/
 │   └── FAA_Wildlife_Strike_Risk_Dashboard.twbx
 ├── visualizations/                Exported EDA charts (PNG)
+├── DATA230_Report.pdf             Final technical report
 ├── DATA230_Final_Presentation (1).pptx   Final presentation
 ├── Group 2 DATA 230 Mid-Presentation.pptx
 ├── WILDLIFE_EDA_revised (1).ipynb        Mid-term EDA (earlier version)
@@ -131,8 +134,6 @@ Open with Tableau Desktop or Tableau Public.
 5. Open the dashboards (see above).
 
 **Python libraries:** pandas, numpy, pyarrow, scikit-learn, shap, matplotlib, seaborn, plotly, streamlit.
-
-
 
 
 
