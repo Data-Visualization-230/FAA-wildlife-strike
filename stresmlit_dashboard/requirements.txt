@@ -1,5 +1,0 @@
-streamlit>=1.68
-plotly>=6.0
-pandas>=2.2
-numpy>=1.26
-pyarrow>=15
